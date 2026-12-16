@@ -1,0 +1,80 @@
+html {
+  height: 100%;
+}
+body {
+  background-color:hsl(30, 38%, 92%);
+  font-family: 'Poppins', sans-serif;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+
+}
+.container {
+  display: flex;
+  max-width: 600px;
+  background-color: hsl(0, 0%, 100%);
+  border-radius: 15px;
+
+}
+.product-info{
+ padding: 42px;
+ justify-content: center;
+font-size: 14px;
+ 
+}
+
+img {
+height: 500PX;
+width: 300px;
+border-radius: 15px 0px 0px 15px;
+}
+
+.fraunces{
+  font-family: fraunces;
+  font-weight: 700;
+  
+}
+.montserrat{
+  font-family: montserrat;
+  font-weight: 500;
+  color: hsl(228, 12%, 48%);
+}
+.button {
+display: flex;
+align-items: center;
+justify-content: center;
+font-weight: 700;
+background-color:hsl(158, 36%, 37%);
+padding: 15px;
+border-radius: 8px;
+color:hsl(0, 0%, 100%);
+width: 200px;
+}
+.button::before {
+  content: url(/images/icon-cart.svg);
+  display: inline-block;
+  margin-right: 10px;
+
+}
+.discount {
+  color:hsl(158, 36%, 37%);
+  font-size: 32px;
+}
+.title { 
+  text-transform: uppercase;
+  letter-spacing: 5px;
+  font-size: 15px;
+}
+.price {
+  display: flex;
+  align-items: center;
+  margin: 40px 0px;
+}
+.normal {                
+  text-decoration: line-through;
+}
+span {
+  margin-right: 20px;
+}
